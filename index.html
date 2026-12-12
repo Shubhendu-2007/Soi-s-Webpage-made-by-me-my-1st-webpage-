@@ -137,25 +137,24 @@ style="max-width:90%; height:auto; display:block; margin:15px auto;">
 </p>
 
 <script>
-
 function checkPassword() {
 
-    var password = prompt("পাসওয়ার্ড দিন:");
+    let password = prompt("পাসওয়ার্ড দিন:");
 
-    if (password === "soichakla@2821") {
+    const correctPassword = "Soi2026";
 
-        window.location.href = "./subpage.html";
+    if (password !== null &&
+        password.trim() === correctPassword) {
+
+        window.location.assign("subpage.html");
 
     } else if (password !== null) {
 
         alert("ভুল পাসওয়ার্ড! আবার চেষ্টা করুন।");
 
     }
-
 }
-
 </script>
-
 </body>
 </html>
 ```
